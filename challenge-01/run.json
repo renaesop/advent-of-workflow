@@ -1,0 +1,23 @@
+{
+  "instanceId": "chubboy-c01-20261204-054955",
+  "workflow": "pneumatic_letter_tube",
+  "status": "COMPLETED",
+  "started": "2026-12-03T21:49:55.825525",
+  "ended": "2026-12-03T21:49:55.900264",
+  "input": {
+    "letterId": "L-0042",
+    "child": "Ada",
+    "text": "Dear Santa, I would like a Bicycle, a Chemistry Set and a puppy. Love, Ada"
+  },
+  "output": {
+    "letterId": "L-0042",
+    "child": "Ada",
+    "wishes": [
+      "BIK",
+      "CHM",
+      "PUP"
+    ],
+    "niceScore": 92,
+    "giftCode": "GIFT-BIK-0042"
+  }
+}
