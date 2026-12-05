@@ -1,0 +1,37 @@
+{
+  "instanceId": "chubboy-c03-b-20261205T120247Z",
+  "workflow": "nice_list_terminal",
+  "status": "COMPLETED",
+  "startedUTC": "2026-12-05T12:02:47.536542+00:00",
+  "endedUTC": "2026-12-05T12:03:07.589775+00:00",
+  "input": {
+    "childId": "C-104",
+    "child": "Bo",
+    "deeds": [
+      {
+        "deed": "shared sledge",
+        "points": 20
+      },
+      {
+        "deed": "fed reindeer",
+        "points": 15
+      },
+      {
+        "deed": "snowball at elf",
+        "points": -10
+      },
+      {
+        "deed": "tidied workshop",
+        "points": 25
+      }
+    ]
+  },
+  "output": {
+    "childId": "C-104",
+    "score": 50,
+    "band": "grey",
+    "verdict": "nice",
+    "decidedBy": "timeout",
+    "giftBudget": 100
+  }
+}
