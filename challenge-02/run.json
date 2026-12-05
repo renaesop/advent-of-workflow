@@ -1,0 +1,27 @@
+{
+  "instanceId": "chubboy-c02-20261204-054955",
+  "workflow": "assembly_bay_seven",
+  "status": "COMPLETED",
+  "started": "2026-12-03T21:49:55.845281",
+  "ended": "2026-12-03T21:49:55.945543",
+  "input": {
+    "crateId": "CR-7",
+    "toys": [
+      "TRAIN",
+      "DOLL",
+      "KITE",
+      "ROBOT",
+      "YOYO",
+      "DRUM"
+    ]
+  },
+  "output": {
+    "crateId": "CR-7",
+    "totalToys": 6,
+    "built": 5,
+    "defective": [
+      "YOYO"
+    ],
+    "totalWeightGrams": 5000
+  }
+}
